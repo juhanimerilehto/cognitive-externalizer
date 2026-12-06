@@ -1,0 +1,5 @@
+# Checked prerequisites v1
+Scope: Atlas workshop
+Inspection requires Badge.
+Badge requires Enrollment.
+Badge is unavailable.

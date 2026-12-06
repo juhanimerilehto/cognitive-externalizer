@@ -1,0 +1,1 @@
+A vibration controller sends a warning only when the reading is strictly above 18 millimeters per second. It sends a separate quiet-state notice only when the reading is strictly below 2 millimeters per second. Readings at 18 and 2 do not trigger either notice. The enclosure was replaced last month; neither threshold changed.

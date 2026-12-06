@@ -1,0 +1,7 @@
+# Historical examples
+
+Launch release requires a review card. The review card needs a signature. The signature is unavailable.
+
+# Active operations
+
+Cart staging requires a bay check. The bay check needs a floor marker.

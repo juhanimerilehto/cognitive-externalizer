@@ -42,4 +42,3 @@ Model-backed commands, tested versions, artifact checksums, and limitations are 
 These are local research runs, not general accuracy estimates. The preview does not verify the truth of source documents, infer arbitrary causes, or treat a model vote as proof. It can miss relevant passages, abstain, and fail to produce novel hypotheses. Read the [hybrid evaluation notes](docs/HYBRID_CASCADE.md) for scope and failure cases.
 
 **Status:** Research preview. The code is [MIT licensed](LICENSE). No model weights, runtime binaries, private source material, or live session data are included.
-

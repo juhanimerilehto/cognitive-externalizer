@@ -1,0 +1,100 @@
+Study design	2,5	What did the report measure, and what was its main unit of observation?
+Study design	5	What was the exact size of the main sample?
+Study design	5	How many main-sample sessions came from Chat and Cowork?
+Study design	5	How many main-sample sessions came from Claude Code?
+Study design	5	What were the start and end dates of the main sample?
+Study design	4	What information did the classification system retain from transcripts?
+Study design	4	What kinds of open-ended research information were not extracted and stored?
+Study design	4,5	What aggregation and minimum-account privacy safeguards did the report describe?
+Study design	5	What did the first and second classifiers do differently?
+Study design	5	How many tasks, fields, and subfields were in SciNet?
+Field patterns	5	Which three fields had the largest session shares on Claude?
+Field patterns	5	What was the reported log-log correlation between researcher share and session share on Claude?
+Field patterns	6	What do the two axes of Figure 1 measure, and how are they scaled?
+Field patterns	7	How should a field above the 45-degree line in Figure 1 be interpreted?
+Field patterns	7	Which formal sciences have high usage relative to their researcher populations?
+Field patterns	7	How does medicine's relative use differ from its large absolute session share?
+Field patterns	8	Why are some subfields not shown in Figure 2?
+Field patterns	31	Why are low-volume subfield usage shares less precise?
+Field patterns	31	Which countries did the authors exclude from the global researcher denominator?
+Field patterns	31	Does coding work in another computational science automatically count as computer science?
+Research tasks	9	What are the eight categories of research work analyzed in the report?
+Research tasks	9,31,32	What work is excluded when the report distinguishes research from non-research tasks?
+Research tasks	9	What evidence did the authors use to validate task-time estimates?
+Research tasks	9	How do data analysis shares on Claude and Claude Code compare with the researcher-time benchmark?
+Research tasks	9	How does the Claude writing and communication share compare with researcher time?
+Research tasks	9,10	What percentages are reported for data gathering on Claude, Claude Code, and in researcher time?
+Research tasks	10	How did the report contrast physical and digital forms of data collection?
+Research tasks	10	How does ideation's share differ across Claude, Claude Code, and researcher time?
+Research tasks	10	What does the black marker in Figure 3 represent?
+Research tasks	32	Which individual task was most frequent on both Claude and Claude Code, and at what shares?
+Survey evidence	10	How many scientists responded to the survey and which fields were most represented?
+Survey evidence	32	How were survey participants recruited and why might that affect generalization?
+Survey evidence	10,11	Which categories had the highest self-reported AI use?
+Survey evidence	11	Which categories did respondents rank first and second for producing important research results?
+Survey evidence	11	How did survey respondents allocate points to rate the importance of research tasks?
+Survey evidence	11	In which categories did survey participants report more shared or delegated AI use?
+Survey evidence	11	Why might the session classification undercount ideation?
+Survey evidence	11	Does low ideation usage establish that AI cannot help with ideation?
+Survey evidence	28	What comparison with top researchers did the survey ask participants to make?
+Survey evidence	28,29	How do respondents' expectations for individual tasks differ from expectations for autonomous whole projects?
+Interfaces and outputs	5,11,12	How does the Claude Science interface differ from general-purpose Claude and Claude Code?
+Interfaces and outputs	12	Why did the report say scientists often need multiple separate research platforms?
+Interfaces and outputs	2,12	How did Claude Science's share of idea generation compare with Claude's?
+Interfaces and outputs	13	What does Figure 5 compare in its lower panel?
+Interfaces and outputs	13	What high-autonomy shares were reported for Claude Science, Claude, and Claude Code?
+Interfaces and outputs	13	How does the report define doctoral-level training in the comparison?
+Interfaces and outputs	14	What do the hatched orange and blue bars in Figure 6 represent?
+Interfaces and outputs	14,15	Across which broad fields were written artifacts relatively more common?
+Interfaces and outputs	32	What counts as a written artifact versus a technical artifact?
+Interfaces and outputs	32	Why does the report describe cross-interface differences as patterns of use, not tool effects?
+Capability measures	16	What question is the classifier asked when comparing two research steps?
+Capability measures	16	What statistical model aggregates the head-to-head capability comparisons?
+Capability measures	16	How are step-level capability scores turned into task-level scores?
+Capability measures	16	Why is this measure called theoretical AI capability rather than a benchmark of successful task completion?
+Capability measures	16,17	How is the task use ratio calculated?
+Capability measures	16	What does a task use ratio of one represent?
+Capability measures	16	If a task takes 5% of researcher time and accounts for 10% of sessions, what use ratio does the report give?
+Capability measures	16,17	How does reported usage differ between the bottom and top capability quintiles?
+Capability measures	17	Why does the report describe the Claude Code capability-use gradient as steeper?
+Capability measures	17	What three characteristics make an activity suitable for reinforcement learning in the report?
+Capability measures	18	What correlation does the report give between the RL index and capability score?
+Capability measures	18	What correlation does the report give between cognitive work and capability score?
+Capability measures	18	How do physical work and interpersonal work correlate with capability scores?
+Capability measures	18	What relationship does the report find between regulatory restrictions and capability scores?
+Capability measures	19	Why can a zero dot in Figure 10 be misleading as a literal adoption estimate?
+Capability measures	19,20	What subfield-level capability-use correlations are reported for Claude and Claude Code?
+Capability measures	20	How are task scores aggregated for the horizontal axis of Figure 11?
+Capability measures	20	How is usage per researcher calculated in Figure 11?
+Capability measures	21	How does autonomy vary with theoretical capability across subfields?
+Capability measures	21	How does Figure 12 handle tasks not covered by any session and plotted outliers?
+Acceleration scenarios	22	What two ways could AI accelerate discovery, and which one did the scenario model focus on?
+Acceleration scenarios	22	What does Scenario 1 assume about adoption and existing capabilities?
+Acceleration scenarios	22	What fractions of non-physical steps are automated in Scenarios 2 and 3?
+Acceleration scenarios	22	Who performs physical steps in all three scenarios?
+Acceleration scenarios	22	Are the scenarios forecasts, and what do the authors say they are intended to illustrate?
+Acceleration scenarios	23	What five levels of use did the survey map to shares of human task-step time?
+Acceleration scenarios	23	How did the authors allocate the reported usage levels across task steps in Scenario 1?
+Acceleration scenarios	24	What is the difference between the two panels of Figure 13?
+Acceleration scenarios	24,25	What range of acceleration under current capabilities does the report illustrate with specific fields?
+Acceleration scenarios	25	Why do the most AI-ready fields still reach only about twice current output in Scenario 1?
+Acceleration scenarios	25	Why can the arts and history have low AI shares even when much of their work is cognitive?
+Acceleration scenarios	25,26	Was observed Claude usage an input to the AI-share calculation used in Figure 14?
+Acceleration scenarios	26,27	What Scenario 2 output multiples are reported for computer science and bench or medical sciences?
+Acceleration scenarios	27	What share of non-physical researcher time is automated in computer science versus the arts under Scenario 2?
+Acceleration scenarios	27	How do the illustrative Scenario 3 gains differ between predominantly cognitive fields and bench sciences?
+Acceleration scenarios	27	What share of researcher time do physical steps still represent in the Scenario 3 bench-science discussion?
+Acceleration scenarios	27	What cost assumption caps gains near sixteenfold in the scenario without physical bottlenecks?
+Acceleration scenarios	27	What effect would halving AI costs have on the modeled ceiling in fields without physical bottlenecks?
+Acceleration scenarios	27	Which equipment or system-level costs and constraints are not accounted for in the model?
+Acceleration scenarios	27,28	How could simulations or the quality of ideas change the scenario results?
+Limits and expectations	28	What proportion of surveyed researchers said AI already matched top researchers at data analysis?
+Limits and expectations	28	What shares expect AI to match top researchers at analysis, writing, ideation, and data gathering by 2030?
+Limits and expectations	29	What percentages expect autonomous full projects by 2030 and 2035, or never?
+Limits and expectations	29	How do respondents' expectations for autonomous major breakthroughs differ from those for whole projects?
+Limits and expectations	29,30	What factors could make adoption lag underlying AI capabilities?
+Limits and expectations	30	Why can choosing a research question remain a bottleneck even if answering it becomes cheaper?
+Limits and expectations	30	Why could higher paper output burden the scientific community?
+Limits and expectations	30	Which institutions shape whether efficiency yields more papers or better research?
+Limits and expectations	30,31	What rationale does the report give for keeping human checkpoints in some research decisions?
+Limits and expectations	31	Why could AI improve or worsen researchers' job satisfaction?

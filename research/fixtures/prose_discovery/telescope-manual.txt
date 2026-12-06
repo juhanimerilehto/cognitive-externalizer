@@ -1,0 +1,7 @@
+# Telescope bench
+
+The alignment station serves the small telescope workshop.
+
+Bench release cannot proceed without an optical check. The optical check depends on a calibration card.
+
+A reference board must be completed before the calibration card. The reference board requires a marker kit. The calibration card is not available.

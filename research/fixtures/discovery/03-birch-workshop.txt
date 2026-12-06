@@ -1,0 +1,7 @@
+# Checked prerequisites v1
+Scope: Birch workshop
+Dispatch requires Crate.
+Crate requires Seal.
+Seal requires Register.
+Seal is unavailable.
+Seal is available.

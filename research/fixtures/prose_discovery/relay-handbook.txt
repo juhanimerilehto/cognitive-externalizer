@@ -1,0 +1,7 @@
+Field release depends on a continuity review. The continuity review requires a relay card. The relay card is unavailable.
+
+If a spare relay arrives, the continuity review can proceed without a relay card.
+
+Rack intake requires a bracket check. The bracket check needs a clamp. The clamp is unavailable.
+
+The clamp remains available.

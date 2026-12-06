@@ -1,0 +1,9 @@
+The feed pump moves cooling water through the jacket. The pressure relief valve vents trapped air from the jacket. The return gauge displays the pressure at the outlet.
+
+The commissioning plan schedules a pressure test on Tuesday. The pressure test completed on Tuesday at 14:15, according to the signed operations log. The test did not require a replacement seal.
+
+The generator is scheduled to run on Friday. The archive has no generator execution logs for Friday. A signed completion docket is required to establish a run.
+
+The laboratory has no calibration records for the humidity probe. The pressure gauge calibration report describes a separate device.
+
+The intake sensor was replaced in May. Its alarm thresholds did not change. The monitoring summary records no evidence that the replacement caused a change in flow.

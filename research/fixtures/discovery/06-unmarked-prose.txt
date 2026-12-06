@@ -1,0 +1,4 @@
+A note for discussion: Dispatch requires Reserve paperwork.
+Reserve paperwork requires Red token.
+Packing requires Unverified docket.
+Unverified docket is unavailable.

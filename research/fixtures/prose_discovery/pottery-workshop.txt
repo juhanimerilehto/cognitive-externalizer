@@ -1,0 +1,5 @@
+The pottery room keeps this handover beside the drying rack.
+
+Kiln intake can only proceed after a glaze review. The glaze review needs a batch ticket. The batch ticket depends on a tray label. The tray label is available.
+
+Parcel intake requires a scale check. The scale check needs a level surface. Parcel intake does not require a level surface.

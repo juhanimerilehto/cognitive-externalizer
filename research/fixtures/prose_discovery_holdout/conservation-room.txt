@@ -1,0 +1,7 @@
+Paper intake requires a humidity check. The humidity check needs a witness card.
+
+That requirement was superseded.
+
+Glass intake requires a support collar. The support collar needs a spacer.
+
+The spacer can be omitted.

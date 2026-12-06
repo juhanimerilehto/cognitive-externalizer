@@ -1,0 +1,4 @@
+# Checked prerequisites v1
+Scope: Atlas workshop
+Dispatch requires Packing.
+Packing requires Inspection.

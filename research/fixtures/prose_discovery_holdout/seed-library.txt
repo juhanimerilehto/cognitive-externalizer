@@ -1,0 +1,5 @@
+The seed library uses a binder at the dispatch counter.
+
+An accession card is required for packet dispatch. A ledger entry is a prerequisite for the accession card. The ledger entry needs a shelf code. The shelf code depends on a drawer map. The ledger entry remains unavailable.
+
+Catalog intake needs a label review. The label review requires an accession stamp. The accession stamp is available.

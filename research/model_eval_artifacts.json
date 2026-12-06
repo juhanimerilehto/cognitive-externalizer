@@ -1,0 +1,20 @@
+{
+  "llama_cpp_build": "b13005",
+  "models": [
+    {"name":"qwen2-bf16","path":"models/base/qwen3.5-2B","repository":"Qwen/Qwen3.5-2B","note":"Pre-existing workspace snapshot"},
+    {"name":"qwen2-q4","path":".model-eval/models/qwen2/Qwen3.5-2B-Q4_K_M.gguf","repository":"unsloth/Qwen3.5-2B-GGUF","revision":"f6d5376be1edb4d416d56da11e5397a961aca8ae","bytes":1280835840,"sha256":"aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"},
+    {"name":"qwen4-q4","path":".model-eval/weights/Qwen3.5-4B-Q4_K_M.gguf","repository":"unsloth/Qwen3.5-4B-GGUF","revision":"e87f176479d0855a907a41277aca2f8ee7a09523","bytes":2740937888,"sha256":"00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"},
+    {"name":"lfm3-qad","path":".model-eval/models/lfm3/LFM3-1.7B-QAD-Q4_0.gguf","repository":"LiquidAI/LFM3-1.7B-GGUF","revision":"cd0c74c575b5c416f3011b5b4c298077f26ca8c2","bytes":1049615680,"sha256":"43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"},
+    {"name":"minicpm1-q4","path":".model-eval/models/minicpm1/MiniCPM5-1B-Q4_K_M.gguf","repository":"openbmb/MiniCPM5-1B-GGUF","revision":"5385560dd3e232bcc3577fd9442c332cad2facbd","bytes":688065920,"sha256":"81b64d05a23b17b34c475f42b3e72fbde62d4b92cc34541f7a8031d0752deafa"},
+    {"name":"minicpm2-q4","path":".model-eval/models/minicpm2/MiniCPM5-2B-Q4_K_M.gguf","repository":"openbmb/MiniCPM5-2B-GGUF","revision":"8ad02b786ab81e33d465e1c80562640c55ab2877","bytes":1561318368,"sha256":"ec2d5801640099e97d8d7e8003ad4d81f336e757811f03a26173dddf386602fd"},
+    {"name":"granite42-q4","path":".model-eval/models/granite/granite-4.2-3b-Q4_K_M.gguf","repository":"ibm-granite/granite-4.2-3b-GGUF","revision":"c40945d71cd90f249a56985e8155551a9188dc30","bytes":2244011552,"sha256":"e0406663965846ae22a403456eb826ccce5f450840491f71952f18a7cb78e7d5"},
+    {"name":"minicpm15-q4","path":".model-eval/weights/MiniCPM5-15B-A2.5B-Q4_K_M.gguf","repository":"openbmb/MiniCPM5-15B-A2.5B-GGUF","revision":"9f0e57b2c67d789c4d746ea10090653fa37886c9","bytes":9115883936,"sha256":"658e7b698a9ad0a7bd061b9a676a48c5c6acc0cf8bb98e327d6b3c8b306cf523"},
+    {"name":"inkling2-mini-q4","path":".model-eval/weights/Inkling-2-Mini-UD-Q4_K_M.gguf","repository":"unsloth/Inkling-2-Mini-GGUF","revision":"8078d149286eec7193795413b9e0643da6d11fa1","bytes":16610544608,"sha256":"78fcedcf93c5d1bfe83e225513b71392bb52259be0eaa5f8899c856a2e5834ae"},
+    {"name":"k2-horizon-0.9b-q6","path":".model-eval/models/k2/K2-Horizon-1B-Q6_K.gguf","repository":"IFM/K2-Horizon-0.9B-GGUF","revision":"8055ef2dc1d1577663e03b64f0aaa06ac036d8ef","bytes":887487872,"sha256":"b2fee1579df3fccd3d1784f30262b8ce76dfdb2c585310bd418c7c5d2eed256c"},
+    {"name":"d1-q4","path":".model-eval/models/d1/onnx/decoder_q4.onnx_data","repository":"LiquidAI/d1-2B-ONNX","revision":"2fd61486312020c30a1e3aa5aa677424672b2b37","bytes":1741806592,"sha256":"e72031f1b00e3273e286b4125d1b58c20b59c7e031bd791796277e0fab65b14b"},
+    {"name":"deberta-fp32","path":".model-eval/models/deberta/model.safetensors","repository":"MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli","revision":"6f5cf0a2b59cabb106aca4c287eed12e357e90eb","bytes":368877646,"sha256":"06d6fd89edd4f97816831626daafbdb0b029cf63bae8edc0bccab1d64e2e7707"},
+    {"name":"deberta-int8","path":".model-eval/models/deberta-int8/model_quantized.onnx","repository":"Xenova/DeBERTa-v3-base-mnli-fever-anli","revision":"72a1ce83a0144efaf828b3c3844320a61197a53d","bytes":244291931,"sha256":"ab9da76bb06054ea6b921560c1ecf5683a9e4d96f0ea73d78d3b4a8990aea882"},
+    {"name":"ettin32-fp32","path":".model-eval/models/ettin32/model_O2.onnx","repository":"cross-encoder/ettin-reranker-32m-v1","revision":"b33e5ceb5110773ea9cf5e00c9bedc83a8c2afdd","bytes":127698090,"sha256":"284eb61308eae07b52f613da717921718d8d7b4ecfb942362c7afc4428ebe583"},
+    {"name":"ettin32-int8","path":".model-eval/models/ettin32/model_quint8_avx2.onnx","repository":"cross-encoder/ettin-reranker-32m-v1","revision":"b33e5ceb5110773ea9cf5e00c9bedc83a8c2afdd","bytes":32416083,"sha256":"7ca231b98dc591122774127865a293aae90b9a2ccb148afe8c2587d03703f8d0"}
+  ]
+}

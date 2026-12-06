@@ -1,0 +1,12 @@
+# Checked prerequisites v1
+Scope: Delta studio
+Release requires Review.
+Review requires Sample.
+Release does not require Sample.
+Sample requires Gauge.
+Gauge is unavailable.
+Intake requires Ticket.
+Intake does not require Ticket.
+Ticket requires Key.
+Winding requires Fixture.
+Fixture requires Winding.

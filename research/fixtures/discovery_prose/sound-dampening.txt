@@ -1,0 +1,1 @@
+Testers observed that adding a felt pad coincided with lower cabinet noise. The fan speed also changed during the same test. The test did not establish the cause of the noise reduction.

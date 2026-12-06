@@ -1,0 +1,10 @@
+# Checked prerequisites v1
+Scope: Linden center
+Pickup requires Ledger.
+Ledger is unavailable.
+Intake requires Approval.
+Approval is unavailable.
+Intake is available.
+Upload requires Folder.
+Folder requires Archive.
+Upload requires Archive.

@@ -1,0 +1,5 @@
+The current backup policy, effective 2026-03-01, schedules a full backup on Mondays at 02:00 local time. No Sunday backup is scheduled under the current policy. A Sunday backup did run on 2026-02-22 under the prior policy. The archive has no execution records after March 1; the current schedule does not establish that a specific job ran.
+
+The garden sensor sends a high-temperature alert only when its reading is strictly above 40 degrees Celsius. It sends a low-temperature alert only when the reading is below 5 degrees Celsius. Readings at 40 and 5 are not alerts. The sensor was replaced in April; the thresholds did not change.
+
+The orchard survey found that rainfall and fruit yield rose together. It did not control fertilizer application, which also changed. The survey did not establish the cause of the yield change.

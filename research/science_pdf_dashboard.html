@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Discovery Atlas | Cognitive Externalizer</title>
+<style>
+:root{--ink:#172b30;--forest:#183b39;--paper:#f4f2e8;--card:#fffdf6;--muted:#4e6563;--line:#cbd2c7;--mint:#226b59;--gold:#e4a654;--serif:Georgia,"Palatino Linotype",serif;--mono:"Cascadia Mono",Consolas,monospace;--body:"Trebuchet MS",Verdana,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.53 var(--body);background:radial-gradient(ellipse at 82% 0,#e4ede0 0,transparent 58rem),var(--paper)}button,select,input{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #007459;outline-offset:3px}button:disabled{opacity:.5;cursor:default}
+.hero{background:radial-gradient(circle at 89% 19%,#356155,transparent 34%),var(--forest);color:#fffdf4;padding:25px max(5vw,25px) 46px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-radial-gradient(ellipse at 87% 117%,transparent 0 22px,#c3e3a812 23px 24px,transparent 25px 42px)}.top,.hero h1,.intro{position:relative;z-index:1}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:24px;border-bottom:1px solid #f1fff139}.eyebrow,.tag,.sectionnum,.micro{font:700 .72rem/1.3 var(--mono);letter-spacing:.11em;text-transform:uppercase}.top span:last-child{border:1px solid #d6e8d272;padding:6px 12px;border-radius:20px;white-space:nowrap}.hero h1{font:clamp(3.1rem,8vw,7.8rem)/.97 var(--serif);font-weight:400;letter-spacing:-.072em;margin:28px 0 14px}.intro{font-size:clamp(.95rem,2vw,1.22rem);max-width:52rem;color:#deebe0;margin:0}
+main{max-width:1560px;margin:auto;padding:0 4vw 50px}.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:17px 0 34px}.metric{border:1px solid var(--line);border-top:3px solid var(--forest);background:var(--card);padding:11px 15px;min-height:105px}.metric b{display:block;font:normal clamp(1.9rem,3.8vw,3rem)/1.16 var(--serif);letter-spacing:-.055em}.metric span{display:block;color:var(--muted);font-size:.77rem}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:25px 0 12px}.sectionhead h2{font:normal clamp(2rem,4vw,3.2rem)/1.06 var(--serif);letter-spacing:-.04em;margin:2px 0}.sectionnum{color:var(--mint)}.sectionhead p{color:var(--muted);max-width:37ch;margin:0;font-size:.85rem}
+.atlas{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(270px,1fr);gap:12px}.mapbox,.inspect,.card{border:1px solid var(--line);background:var(--card)}.mapbox{min-width:0;background:radial-gradient(circle,#9eb8a966 1px,transparent 1.15px) 0 0/19px 19px,#f8f8ee;display:flex;flex-direction:column}.mapscroller{overflow:auto;min-height:200px}.mapbox svg{width:100%;height:auto;min-width:620px;display:block}.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.75rem;padding:11px 14px;border-top:1px solid var(--line);background:var(--card)}.legend span{display:flex;gap:6px;align-items:center}.dot{width:10px;height:10px;display:inline-block;background:var(--mint);border-radius:50%}.square{width:10px;height:10px;display:inline-block;background:#315a69}.dash{display:inline-block;width:17px;border-top:1px dashed #687e75}.solid{display:inline-block;width:17px;border-top:2px solid #226b59}
+.inspect{padding:18px 20px;max-height:680px;overflow:auto;min-width:0}.inspect h3{margin:8px 0 10px;font:normal 1.63rem/1.13 var(--serif)}.inspect p{margin:9px 0}.inspect blockquote{margin:8px 0;padding:7px 10px;border-left:3px solid #8eada0;background:#f1f3ea;font-size:.82rem}.inspect .answer{white-space:pre-line}.muted{color:var(--muted)}.chip{display:inline-block;border:1px solid var(--line);border-radius:18px;padding:2px 8px;font-size:.72rem;margin:2px 4px 2px 0;background:#f0f3ea}.action{color:var(--mint);border:0;background:transparent;text-decoration:underline;padding:4px 2px;text-align:left}.rating{display:grid;grid-template-columns:100px 1fr 30px;align-items:center;gap:9px;font-size:.78rem;margin:5px 0}.track{height:6px;background:#dce5d8;border-radius:6px}.track b{height:100%;display:block;background:var(--mint);border-radius:6px}
+.filterbar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:5px 0 13px}.filterbar label{display:grid;gap:2px;min-width:150px}.filterbar label:first-child{flex:1}.filterbar :is(select,input){padding:8px;border:1px solid #aebfb2;background:var(--card);min-width:0;width:100%;border-radius:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:11px}.card{padding:14px;display:flex;flex-direction:column;min-height:194px;text-align:left;transition:background .15s,transform .15s;border-left:4px solid var(--accent,var(--mint))}.card:hover{background:#edf4e9;transform:translateY(-2px)}.card[aria-pressed=true]{background:#e5eee0;outline:1px solid var(--mint)}.cardrow{display:flex;justify-content:space-between;gap:5px;align-items:start}.score{font:normal 1.6rem/1 var(--serif);white-space:nowrap}.card h3{font:normal 1.25rem/1.2 var(--serif);margin:10px 0 6px}.preview{font-size:.81rem;color:var(--muted);margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.cardfooter{margin-top:auto}.footnote{border-top:1px solid var(--line);padding-top:15px;margin-top:27px;color:var(--muted);max-width:105ch;font-size:.83rem}.pager{display:flex;gap:10px;align-items:center;margin-top:12px}.pager button{padding:5px 12px;background:var(--card);border:1px solid var(--line)}
+.node{cursor:pointer}.node:focus-visible{outline:none}.node:focus-visible .symbol{stroke:#132b28;stroke-width:3}.node text{font:10.2px var(--mono);fill:#294541;pointer-events:none}.node .symbol{transition:opacity .15s}.graphline{pointer-events:none}
+@media(max-width:850px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.atlas{grid-template-columns:1fr}.inspect{max-height:none}.sectionhead{align-items:start;flex-direction:column}.hero{padding-bottom:30px}}
+@media(max-width:460px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{min-height:84px}.top .eyebrow{font-size:.62rem}.mapbox svg{min-width:610px}.filterbar label{min-width:130px}}
+@media(max-width:540px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:flex-start;flex-wrap:wrap}.metric{padding:9px 10px}.hero h1{letter-spacing:-.058em}.inspect{padding:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="top"><span class="eyebrow">Cognitive Externalizer / Document run</span><span class="micro" id="state">Offline analysis</span></div><h1>Discovery Atlas</h1><p class="intro" id="intro"></p></header>
+<main>
+<section class="metrics" id="metrics" aria-label="Run metrics"></section>
+<header class="sectionhead"><div><div class="sectionnum">01 / Evidence map</div><h2>Follow the evidence</h2></div><p>Choose a question, topic, or page to trace its connections. Citation links show attribution, not proof.</p></header>
+<section class="atlas"><div class="mapbox"><div class="mapscroller"><svg id="map" role="group" aria-label="Interactive topic, question and page graph" viewBox="0 0 830 640"></svg></div><div class="legend"><span><i class="dot"></i> Question</span><span><i class="square"></i> PDF page</span><span><i class="dash"></i> Topic membership</span><span><i class="solid"></i> Citation used</span></div></div><aside class="inspect" id="inspect" aria-live="polite"></aside></section>
+<header class="sectionhead" id="deck"><div><div class="sectionnum">02 / Writing review</div><h2>The question deck</h2></div><p>Five dimensions, each out of four. Scores are advisory and shown only when the local reviewer returned a rating.</p></header>
+<div class="filterbar">
+<label><span class="micro">Search</span><input id="find" type="search" placeholder="Search questions or answers"></label>
+<label><span class="micro">Topic</span><select id="topic"><option value="">All topics</option></select></label>
+<label><span class="micro">Status</span><select id="status"><option value="">All responses</option><option value="rated">Rated</option><option value="unrated">Unrated</option><option value="page-miss">Reference page not cited</option><option value="reviewed">Manually spot-checked</option><option value="depth">Depth-three replay</option></select></label>
+<label><span class="micro">Sort</span><select id="order"><option value="number">Question order</option><option value="highest">Highest score</option><option value="lowest">Lowest score</option></select></label>
+</div>
+<div class="cards" id="cards"></div><div class="pager"><button id="prev" type="button">Previous</button><span id="pages"></span><button id="next" type="button">Next</button></div>
+<p class="footnote">Method: lexical page retrieval, exact-source selection, then a short model-written brief scored against the selected passages by a separate call to the same local model. The expected-page check is not an accuracy score. Manual spot checks intentionally include successes and known failures and are not an accuracy estimate. The map shows topic and citation links, not inferred scientific relationships. Hypotheses, if admitted, are shown separately in the question details.</p>
+</main>
+<script>
+"use strict";
+const data=/*__RUN_DATA__*/null;
+const {meta,rows}=data;
+const $=id=>document.getElementById(id);
+const E=(tag,text,klass)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(klass)e.className=klass;return e};
+const NS="http://www.w3.org/2000/svg";
+const S=(tag,attrs,text)=>{const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!=null)e.textContent=text;return e};
+const colors=["#227663","#2b687d","#82602b","#8a5062","#576b37","#766675","#a05236","#43606f"];
+const groups=[...new Set(rows.map(r=>r.group))];
+const color=group=>colors[groups.indexOf(group)%colors.length]||colors[0];
+const allPages=[...new Set(rows.flatMap(r=>r.citations.map(c=>c.page)))].sort((a,b)=>a-b);
+const deep=rows.filter(r=>r.exploration), rated=rows.filter(r=>r.writing_score!=null);
+const linked=rows.filter(r=>r.citations.length);
+const audited=rows.filter(r=>r.spotcheck);
+const avg=rated.length?Math.round(rated.reduce((n,r)=>n+r.writing_score,0)/rated.length):null;
+const dims=["directness","completeness","fidelity","clarity","calibration"];
+let selected=rows.find(r=>r.spotcheck?.verdict==="Supported")?.number??rows.find(r=>r.citations.length)?.number??null, activePage=null, cardPage=0;
+const size=16;
+$("state").textContent=rows.length===meta.target&&deep.length===meta.deep_target?"Offline run complete":"Offline run in progress";
+$("intro").textContent=meta.title+": "+meta.source+" / "+meta.pages+" source pages";
+for(const [label,value,detail] of [
+ ["Questions",rows.length+" / "+meta.target,"On this document"],
+ ["With citations",linked.length,rows.filter(r=>r.reference_page_hit).length+" cited an expected page"],
+ ["Writing score",avg==null?"n/a":avg+" / 100",rated.length+" advisory ratings"],
+ ["Pages cited",allPages.length+" / "+meta.pages,audited.length+" manual spot checks"],
+ ["Cascade replays",deep.length+" / "+meta.deep_target,deep.reduce((sum,r)=>sum+r.exploration.hypotheses.length+r.exploration.other_hypotheses,0)+" saved hypotheses"]
+]){const e=E("div",null,"metric");e.append(E("div",label,"micro"),E("b",value),E("span",detail));$("metrics").append(e)}
+for(const group of groups){const opt=E("option",group);opt.value=group;$("topic").append(opt)}
+function actNode(g,label,action){g.classList.add("node");g.setAttribute("role","button");g.setAttribute("tabindex","0");g.setAttribute("aria-label",label);g.append(S("title",{},label));g.addEventListener("click",action);g.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();action()}})}
+function map(){
+ const svg=$("map");svg.replaceChildren();
+ const topic=$("topic").value, active=rows.find(r=>r.number===selected);
+ const pagePos=new Map(allPages.map((p,i)=>[p,59+518*i/Math.max(1,allPages.length-1)]));
+ for(const [x,label] of [[22,"TOPICS"],[242,"QUESTIONS"],[722,"PAGES"]])svg.append(S("text",{x,y:29,fill:"#495f5b","font-size":11,"font-family":"Consolas,monospace","letter-spacing":2},label));
+ const positions=new Map();
+ groups.forEach((g,gi)=>{
+  const y=70+gi*71, series=rows.filter(r=>r.group===g);
+  series.forEach((r,ri)=>positions.set(r.number,[251+(ri%10)*43,y+Math.floor(ri/10)*23]));
+ });
+ const lines=S("g",{class:"graphline",fill:"none"});
+ for(const r of rows){
+  const [x,y]=positions.get(r.number);const gy=70+groups.indexOf(r.group)*71;
+  const lit=selected===r.number||activePage!=null&&r.citations.some(c=>c.page===activePage);
+  const faded=topic&&topic!==r.group;const c=color(r.group);
+  lines.append(S("path",{d:"M 207 "+gy+" H 228 L "+x+" "+y,stroke:c,"stroke-width":lit?1.6:.8,"stroke-dasharray":"3 3",opacity:faded?.07:lit?.8:.2}));
+  for(const p of new Set(r.citations.map(c=>c.page))){const yy=pagePos.get(p);lines.append(S("path",{d:"M "+x+" "+y+" C 653 "+y+" 673 "+yy+" 732 "+yy,stroke:c,"stroke-width":lit?2.2:.67,opacity:faded?.015:lit?.88:.125}))}
+ }
+ svg.append(lines);
+ groups.forEach((group,i)=>{
+  const y=70+i*71,c=color(group),g=S("g",{opacity:topic&&topic!==group?.48:1});
+  const label=group.length>23?group.slice(0,21)+"..":group;
+  g.append(S("rect",{x:18,y:y-12,width:184,height:24,rx:4,fill:c,opacity:.10,class:"symbol"}));
+  g.append(S("circle",{cx:29,cy:y,r:3.5,fill:c}),S("text",{x:40,y:y+4},label));
+  actNode(g,group,()=>{$("topic").value=topic===group?"":group;selected=null;activePage=null;cardPage=0;update()});
+  svg.append(g);
+ });
+ for(const r of rows){
+  const [x,y]=positions.get(r.number),g=S("g",{opacity:topic&&r.group!==topic?.2:1});
+  const lit=selected===r.number||activePage!=null&&r.citations.some(c=>c.page===activePage);
+  const c=color(r.group);
+  g.append(S("circle",{cx:x,cy:y,r:lit?12:9,fill:lit?c:"#f9faf3",stroke:c,"stroke-width":lit?1.8:1.1,class:"symbol"}),
+           S("text",{x,y:y+3.1,"text-anchor":"middle",style:"font-size:8px;fill:"+(lit?"#fff":c)},r.number));
+  actNode(g,"Question "+r.number+": "+r.query,()=>pick(r.number,false));
+  svg.append(g);
+ }
+ for(const [p,y] of pagePos){
+  const lit=p===activePage||active?.citations.some(c=>c.page===p),g=S("g",{});
+  g.append(S("rect",{x:733,y:y-5,width:10,height:10,rx:1,fill:lit?"#ba7138":"#315a69",class:"symbol"}),
+           S("text",{x:752,y:y+3},String(p).padStart(2,"0")));
+  actNode(g,"PDF page "+p,()=>{activePage=p;selected=null;update()});svg.append(g);
+ }
+}
+function details(){
+ const root=$("inspect");root.replaceChildren();
+ if(activePage!=null){
+  root.append(E("div","Source page","micro"),E("h3","PDF page "+activePage),E("p","Questions with citations from this page:","muted"));
+  for(const r of rows.filter(r=>r.citations.some(c=>c.page===activePage))){const b=E("button","Q"+r.number+" / "+r.query,"action");b.onclick=()=>pick(r.number,false);root.append(b,E("br"))}
+  return;
+ }
+ const r=rows.find(row=>row.number===selected);
+ if(!r){root.append(E("div","Node inspector","micro"),E("h3","Select a question"),E("p","Read its answer, score breakdown and exact source passages here.","muted"));return}
+ root.append(E("div","Q"+String(r.number).padStart(3,"0")+" / "+r.group,"micro"),E("h3",r.query),E("p",r.answer,"answer"));
+ if(r.rubric){
+  root.append(E("h3","Writing review / "+r.writing_score));
+  for(const d of dims){const line=E("div",null,"rating");const track=E("div",null,"track");const bar=E("b");bar.style.width=(r.rubric[d]*25)+"%";track.append(bar);line.append(E("span",d),track,E("span",r.rubric[d]+"/4"));root.append(line)}
+ }
+ root.append(E("p",r.review_note,"muted"));
+ if(r.spotcheck)root.append(E("h3","Manual check: "+r.spotcheck.verdict),E("p",r.spotcheck.note));
+ root.append(E("h3","Source passages"));
+ if(!r.citations.length)root.append(E("p","No citation was admitted.","muted"));
+ for(const c of r.citations){const b=E("blockquote");b.append(E("strong","PDF page "+c.page+" / "+c.id),E("div",c.quote));root.append(b)}
+ root.append(E("p","Reference pages for this test: "+r.reference_pages.join(", ")+" | Retrieved: "+r.retrieved_pages.join(", "),"muted"));
+ if(r.exploration){
+  const x=r.exploration;root.append(E("h3","Depth-three replay"),E("p",x.drafts+" candidate drafts / "+x.depth+" admitted depth / "+x.test_plans+" proposed tests"));
+  if(!x.hypotheses.length&&!x.other_hypotheses)root.append(E("p","No hypotheses passed admission.","muted"));
+  for(const h of x.hypotheses)root.append(E("blockquote",h.text));
+  const decisions=Object.groupBy?Object.groupBy(x.decisions,d=>d):x.decisions.reduce((o,d)=>{(o[d]??=[]).push(d);return o},{});
+  for(const [d,items] of Object.entries(decisions))root.append(E("span",d.replaceAll("_"," ")+" "+items.length,"chip"));
+ }
+}
+function pick(n,scroll){selected=n;activePage=null;update();if(scroll)$("inspect").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+function deck(){
+ const text=$("find").value.toLowerCase(),topic=$("topic").value,status=$("status").value,order=$("order").value;
+ const matches=rows.filter(r=>(!topic||r.group===topic)&&(!text||(r.query+" "+r.answer).toLowerCase().includes(text))&&
+   (status!=="rated"||r.writing_score!=null)&&(status!=="unrated"||r.writing_score==null)&&(status!=="depth"||r.exploration)&&
+   (status!=="page-miss"||!r.reference_page_hit)&&(status!=="reviewed"||r.spotcheck));
+ if(order!=="number")matches.sort((a,b)=>a.writing_score==null?b.writing_score==null?a.number-b.number:1:b.writing_score==null?-1:(order==="highest"?b.writing_score-a.writing_score:a.writing_score-b.writing_score)||a.number-b.number);
+ cardPage=Math.min(cardPage,Math.max(0,Math.ceil(matches.length/size)-1));
+ const visible=matches.slice(cardPage*size,(cardPage+1)*size), cards=$("cards");cards.replaceChildren();
+ for(const r of visible){
+  const b=E("button",null,"card");b.type="button";b.style.setProperty("--accent",color(r.group));b.setAttribute("aria-pressed",selected===r.number);
+  const header=E("div",null,"cardrow");header.append(E("span","Q"+String(r.number).padStart(3,"0")+" / "+r.group,"micro"),E("span",r.writing_score==null?"Unrated":r.writing_score+"/100","score"));
+  const footer=E("div",null,"cardfooter");for(const p of new Set(r.citations.map(c=>c.page)))footer.append(E("span","p. "+p,"chip"));
+  if(!r.citations.length)footer.append(E("span","No citation","chip"));if(r.exploration)footer.append(E("span","Cascade","chip"));
+  if(r.spotcheck)footer.append(E("span","Manual: "+r.spotcheck.verdict,"chip"));
+  b.append(header,E("h3",r.query),E("p",r.answer,"preview"),footer);b.onclick=()=>pick(r.number,true);cards.append(b);
+ }
+ if(!visible.length)cards.append(E("p","No questions match these filters.","muted"));
+ $("pages").textContent=matches.length?(cardPage*size+1)+"-"+Math.min((cardPage+1)*size,matches.length)+" of "+matches.length:"0 results";
+ $("prev").disabled=cardPage===0;$("next").disabled=(cardPage+1)*size>=matches.length;
+}
+function update(){map();details();deck()}
+for(const id of ["find","status","order","topic"])$(id).addEventListener(id==="find"?"input":"change",()=>{cardPage=0;update()});
+$("prev").onclick=()=>{cardPage--;deck()};$("next").onclick=()=>{cardPage++;deck()};
+update();
+</script>
+</body>
+</html>

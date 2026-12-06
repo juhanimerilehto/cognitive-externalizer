@@ -1,0 +1,3 @@
+Search evaluation notes. The test corpus has 80 documents, of which 20 are relevant to the example query. The index retrieved 10 documents, and 8 of the retrieved documents were relevant. Precision is the relevant proportion among retrieved items. Recall is the retrieved proportion among relevant items. The report auditor checks whether cited text itself supports the associated claim; an applicable filename alone is not enough.
+
+The retrieval index locates candidate material by query terms. An exact quotation records what a document says, not whether it is correct. The maintenance log says an operator reported equipment damage. The subsequent inspection was postponed, so the damage report was not independently verified.

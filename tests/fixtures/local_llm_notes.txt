@@ -1,0 +1,3 @@
+Large language models learn statistical patterns from text. Many large language models generate text by predicting one token at a time. An LLM can use retrieved passages as input when answering a question.
+
+The archive records that the meeting room was repainted on Friday.

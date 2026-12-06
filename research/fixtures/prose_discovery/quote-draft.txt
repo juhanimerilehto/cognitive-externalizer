@@ -1,0 +1,5 @@
+A volunteer reported that "Frame release requires a support rail. The support rail needs a wedge."
+
+Lamp release depends on a stand review. The stand review requires a floor card.
+
+The stand review is optional.
