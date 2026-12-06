@@ -10,7 +10,11 @@
 
 Ask a question about local text. The model-backed profiles select exact passages for a reader answer. When a document explicitly states a chain of mandatory prerequisites, the checked engine can trace it up to three steps and save a new **source-relative hypothesis** with the exact passages behind it. SQLite holds the evidence and Markdown provides a readable, rebuildable notebook.
 
-> **Example:** Night release requires an optical check. The optical check requires a calibration card. The card is unavailable. The engine can derive that the night release is blocked under those records, without treating that conclusion as independently verified.
+**How to read the diagram:** The arrows mean **requires**, not “happens next.”
+
+1. **Read the record.** The document says the calibration card is unavailable.
+2. **Trace the dependencies.** Night release requires an optical check, and that check requires the card.
+3. **Draw a conclusion.** Even though the document never says so directly, night release is blocked while the card is unavailable. The engine saves that inference with the source passages, not as an independently verified fact.
 
 ## Quick start
 
@@ -42,3 +46,4 @@ Model-backed commands, tested versions, artifact checksums, and limitations are 
 These are local research runs, not general accuracy estimates. The preview does not verify the truth of source documents, infer arbitrary causes, or treat a model vote as proof. It can miss relevant passages, abstain, and fail to produce novel hypotheses. Read the [hybrid evaluation notes](docs/HYBRID_CASCADE.md) for scope and failure cases.
 
 **Status:** Research preview. The code is [MIT licensed](LICENSE). No model weights, runtime binaries, private source material, or live session data are included.
+
