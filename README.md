@@ -2,13 +2,17 @@
 
 ![Cognitive Externalizer: add local documents, ask a question, and get an answer you can trace](docs/assets/research-preview.svg)
 
-**An offline knowledge notebook that turns local documents into traceable answers and source-backed hypotheses.**
+**Ask questions about your own documents. See exactly where the answer came from.**
+
+Give Cognitive Externalizer your notes, manuals, or articles as text or Markdown. It finds relevant passages, shows them alongside the answer, and saves the session in a searchable notebook on your computer. It runs offline.
 
 [Run the demo](#quick-start) · [See the proof](demo/example.md) · [Set up offline](docs/OFFLINE_SETUP.md) · [Read the evaluation](#what-we-measured)
 
-## What it does
+## How it works
 
-Ask a question about local text. The model-backed profiles select exact passages for a reader answer. When a document explicitly states a chain of mandatory prerequisites, the checked engine can trace it up to three steps and save a new **source-relative hypothesis** with the exact passages behind it. SQLite holds the evidence and Markdown provides a readable, rebuildable notebook.
+1. **Find the passages.** The system searches your local files for relevant text. A local language model selects passages from those results, and the code checks that each citation matches the source exactly.
+2. **Check what follows.** When passages state explicit requirements, a separate rule checker can follow the chain up to three steps. If a release requires inspection, and inspection requires a signed checklist, the system can infer that the release also requires the checklist. It shows both passages and labels the result as an inference, not an independently verified fact.
+3. **Keep the trail.** SQLite stores the question, selected passages, and any admitted inferences. The system writes a Markdown report you can read later and lets you search saved statements without loading a model.
 
 ## Quick start
 
