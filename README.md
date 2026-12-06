@@ -6,13 +6,18 @@
 
 Give Cognitive Externalizer your notes, manuals, or articles as text or Markdown. It finds relevant passages, shows them alongside the answer, and saves the session in a searchable notebook on your computer. It runs offline.
 
+**More than a local chatbot:** The optional hybrid profile can keep investigating after the first answer. A GPU writer and parallel CPU scouts take different angles, and only new leads that pass review get to seed the next round.
+
 [Run the demo](#quick-start) · [See the proof](demo/example.md) · [Set up offline](docs/OFFLINE_SETUP.md) · [Read the evaluation](#what-we-measured)
 
 ## How it works
 
 1. **Find the passages.** The system searches your local files for relevant text. A local language model selects passages from those results, and the code checks that each citation matches the source exactly.
-2. **Check what follows.** When passages state explicit requirements, a separate rule checker can follow the chain up to three steps. If a release requires inspection, and inspection requires a signed checklist, the system can infer that the release also requires the checklist. It shows both passages and labels the result as an inference, not an independently verified fact.
-3. **Keep the trail.** SQLite stores the question, selected passages, and any admitted inferences. The system writes a Markdown report you can read later and lets you search saved statements without loading a model.
+2. **Explore in parallel.** In `hybrid-pilot`, a GPU model prepares the initial answer and proposes follow-ups. A smaller CPU model serves up to four parallel scouts in the standard profile. They look at different angles, such as a missing prerequisite, an exception, or a way to test an idea. The scouts share one loaded CPU model.
+3. **Review and cascade.** The system compares suggestions with earlier notes to avoid repeating work, then checks relevance and local evidence. A fresh lead that passes review can seed another round, up to three steps by default. Unchecked guesses don't become facts or seed another round.
+4. **Check what follows and keep the trail.** A separate rule checker can connect explicit requirements without a model's say-so. If a release requires inspection, and inspection requires a signed checklist, the system can infer that the release also requires the checklist. It stores both passages and labels the result as an inference, not a verified fact. SQLite keeps the history; Markdown makes it readable.
+
+The [hybrid guide](docs/HYBRID_CASCADE.md) explains the worker roles and where the cascade stops. The quick-start demo below runs only the rule checker, so it needs no models.
 
 ## Quick start
 
