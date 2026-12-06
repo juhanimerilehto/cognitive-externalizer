@@ -1,6 +1,6 @@
 # Cognitive Externalizer
 
-![Cognitive Externalizer research preview: a source-backed proof from a synthetic observatory example](docs/assets/research-preview.svg)
+![Cognitive Externalizer: add local documents, ask a question, and get an answer you can trace](docs/assets/research-preview.svg)
 
 **An offline knowledge notebook that turns local documents into traceable answers and source-backed hypotheses.**
 
@@ -10,15 +10,11 @@
 
 Ask a question about local text. The model-backed profiles select exact passages for a reader answer. When a document explicitly states a chain of mandatory prerequisites, the checked engine can trace it up to three steps and save a new **source-relative hypothesis** with the exact passages behind it. SQLite holds the evidence and Markdown provides a readable, rebuildable notebook.
 
-**How to read the diagram:** The arrows mean **requires**, not “happens next.”
-
-1. **Read the record.** The document says the calibration card is unavailable.
-2. **Trace the dependencies.** Night release requires an optical check, and that check requires the card.
-3. **Draw a conclusion.** Even though the document never says so directly, night release is blocked while the card is unavailable. The engine saves that inference with the source passages, not as an independently verified fact.
-
 ## Quick start
 
-Requires Python 3.12. This synthetic demo uses the real proof checker, SQLite store, and Markdown writer. **No model, GPU, API key, or network access at runtime.**
+Try a fictional observatory: the notes say night release requires an optical check, and that check requires a calibration card. The demo discovers that night release indirectly requires the card, and saves the passages that support it.
+
+Requires Python 3.12. The demo uses the real proof checker, SQLite store, and Markdown writer. **No model, GPU, API key, or network access at runtime.**
 
 ```sh
 python -m pip install -r requirements-demo.txt
